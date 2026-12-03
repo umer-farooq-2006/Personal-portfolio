@@ -3,27 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal Portfolio Website - Showcase of professional background, skills, and experience">
-  <meta name="author" content="Your Name">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yourwebsite.com/">
-  <meta property="og:title" content="Your Name - Portfolio | Home">
-  <meta property="og:description" content="Software Developer specializing in creating clean, efficient, and user-friendly web applications.">
-  <meta property="og:image" content="https://yourwebsite.com/assets/images/og-image.jpg">
-  <meta property="og:locale" content="en_US">
-  
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://yourwebsite.com/">
-  <meta name="twitter:title" content="Your Name - Portfolio | Home">
-  <meta name="twitter:description" content="Software Developer specializing in creating clean, efficient, and user-friendly web applications.">
-  <meta name="twitter:image" content="https://yourwebsite.com/assets/images/og-image.jpg">
-  
-  <title>Home - Umer Farooq | Portfolio</title>
+  <meta name="description" content="Umer Farooq is a software engineer in Karachi working with React, React Native, and Next.js at Propmotive.">
+  <meta name="author" content="Umer Farooq">
+  <title>Umer Farooq — Software Engineer</title>
 
-  <!-- CSS Files -->
+  <link rel="canonical" href="https://personal-portfolio-alpha-blush-61.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#09090b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://personal-portfolio-alpha-blush-61.vercel.app/">
+  <meta property="og:site_name" content="Umer Farooq">
+  <meta property="og:title" content="Umer Farooq — Software Engineer">
+  <meta property="og:description" content="Software engineer in Karachi. React, React Native, and Next.js at Propmotive.">
+  <meta property="og:image" content="https://personal-portfolio-alpha-blush-61.vercel.app/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Umer Farooq — Software Engineer, Karachi, Pakistan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Umer Farooq — Software Engineer">
+  <meta name="twitter:description" content="Software engineer in Karachi. React, React Native, and Next.js at Propmotive.">
+  <meta name="twitter:image" content="https://personal-portfolio-alpha-blush-61.vercel.app/assets/images/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/layout.css">
@@ -31,353 +37,243 @@
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/accessibility.css">
 
-  <!-- Favicon -->
-  <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
-  
-  <!-- Structured Data - Person Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Your Name",
-    "url": "https://yourwebsite.com",
-    "image": "https://yourwebsite.com/assets/images/profile.jpg",
-    "sameAs": [
-      "https://linkedin.com/in/yourprofile",
-      "https://github.com/yourusername",
-      "https://twitter.com/yourusername"
-    ],
-    "jobTitle": "Software Developer",
+    "name": "Umer Farooq",
+    "jobTitle": "Software Engineer",
+    "url": "https://personal-portfolio-alpha-blush-61.vercel.app/",
+    "image": "https://personal-portfolio-alpha-blush-61.vercel.app/assets/images/og-image.jpg",
+    "email": "umerfarooq13000@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Karachi",
+      "addressCountry": "PK"
+    },
     "worksFor": {
       "@type": "Organization",
-      "name": "Company Name"
+      "name": "Propmotive"
     },
     "alumniOf": {
       "@type": "EducationalOrganization",
-      "name": "University Name"
+      "name": "Virtual University of Pakistan"
     },
+    "sameAs": [
+      "https://www.linkedin.com/in/umer-farooq-0a60992b6",
+      "https://github.com/umer-farooq-2006"
+    ],
     "knowsAbout": [
-      "HTML5",
-      "CSS3",
       "JavaScript",
+      "TypeScript",
       "React",
-      "Node.js",
-      "Web Development",
-      "Responsive Design",
-      "Accessibility"
+      "Next.js",
+      "React Native",
+      "Tailwind CSS",
+      "Firebase"
     ]
   }
   </script>
 </head>
 <body>
-  <!-- Skip to content link for accessibility -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Header and Navigation -->
-  <header class="header" role="banner">
+  <header class="site-header">
     <div class="container">
-      <nav class="nav" role="navigation" aria-label="Main navigation">
-        <a href="index.html" class="nav__brand">Umer Farooq</a>
-
-        <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg class="nav__toggle-icon" width="24" height="24" aria-hidden="true">
-            <use href="#icon-menu"></use>
-          </svg>
-        </button>
-
-        <ul class="nav__list">
-          <li><a href="bio.html" class="nav__link" aria-current="page">Bio</a></li>
-          <li><a href="skills.html" class="nav__link">Skills</a></li>
-          <li><a href="experience.html" class="nav__link">Experience</a></li>
-          <li><a href="contact.html" class="nav__link">Contact</a></li>
+      <a href="#top" class="logo">Umer Farooq</a>
+      <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav__toggle-bars"></span>
+      </button>
+      <nav aria-label="Main">
+        <ul class="nav__list" id="site-nav">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#education">Education</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Main Content -->
-  <main id="main-content" role="main">
-
-    <!-- Hero Section -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="hero__content">
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Karachi, Pakistan</p>
           <h1 id="hero-heading" class="hero__title">Umer Farooq</h1>
-          <p class="hero__subtitle">Software Engineer | Full-Stack Developer | Problem Solver</p>
-          <p class="hero__description">
-            Creating clean, efficient, and user-friendly web applications
+          <p class="hero__role">Software Engineer</p>
+          <p class="hero__lead">
+            I work at Propmotive with React, React Native, and Next.js, and I am studying software engineering at Virtual University of Pakistan.
           </p>
           <div class="hero__actions">
-            <a href="contact.html" class="btn btn--primary btn--large">Get In Touch</a>
-            <a href="experience.html" class="btn btn--secondary btn--large">My Work</a>
+            <a class="btn btn--primary" href="mailto:umerfarooq13000@gmail.com">Email me</a>
+            <a class="btn btn--ghost" href="https://github.com/umer-farooq-2006" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Bio Preview Section -->
-    <section id="bio" class="section" aria-labelledby="bio-heading">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="bio-heading" class="section-heading__title">About Me</h2>
-          <p class="section-heading__subtitle">Get to know me better</p>
-        </div>
-        
-        <div class="bio-preview">
-          <!-- Profile Image -->
-          <div class="bio-preview__image-container">
+        <figure class="hero__portrait">
+          <picture>
+            <source srcset="assets/images/profile.webp" type="image/webp">
             <img
-              src="assets/images/profile pic.png"
-              alt="Profile photo of Umer Farooq"
-              class="bio-preview__image"
-              width="300"
-              height="300"
-              loading="lazy"
+              src="assets/images/profile.jpg"
+              alt="Portrait of Umer Farooq"
+              width="600"
+              height="600"
+              loading="eager"
+              decoding="async"
             >
-          </div>
-
-          <!-- Bio Content -->
-          <div class="bio-preview__content">
-            <p class="bio-preview__text">
-              Hello! I'm a passionate software developer with a focus on creating clean,
-              efficient, and user-friendly web applications. I enjoy turning complex problems
-              into simple, beautiful, and intuitive solutions.
-            </p>
-            <p class="bio-preview__text">
-              With expertise in modern web technologies and a commitment to writing
-              maintainable code, I strive to build applications that not only meet
-              business requirements but also provide exceptional user experiences.
-            </p>
-            <a href="bio.html" class="btn btn--primary">Learn More About Me</a>
-          </div>
-        </div>
+          </picture>
+        </figure>
       </div>
     </section>
 
-    <!-- Skills Preview Section -->
-    <section id="skills" class="section section--alternate" aria-labelledby="skills-heading">
+    <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
-        <div class="section-heading">
-          <h2 id="skills-heading" class="section-heading__title">Skills & Expertise</h2>
-          <p class="section-heading__subtitle">Technologies I work with</p>
-        </div>
-
-        <div class="skills-preview-grid grid--3-cols">
-          <div class="skill-preview-card">
-            <div class="skill-preview-card__icon" aria-hidden="true">🎨</div>
-            <h3 class="skill-preview-card__title">Frontend</h3>
-            <p class="skill-preview-card__description">HTML5, CSS3, JavaScript, Next.js, Tailwind CSS</p>
-          </div>
-
-          <div class="skill-preview-card">
-            <div class="skill-preview-card__icon" aria-hidden="true">⚙️</div>
-            <h3 class="skill-preview-card__title">Backend</h3>
-            <p class="skill-preview-card__description">TypeScript, Python, C++</p>
-          </div>
-
-          <div class="skill-preview-card">
-            <div class="skill-preview-card__icon" aria-hidden="true">🛠️</div>
-            <h3 class="skill-preview-card__title">Tools</h3>
-            <p class="skill-preview-card__description">Git/GitHub, AI powered CLIs</p>
-          </div>
-        </div>
-
-        <div class="section-actions">
-          <a href="skills.html" class="btn btn--secondary">View All Skills</a>
-        </div>
+        <h2 class="section__label" id="about-heading">About</h2>
+        <p class="section__intro">
+          I am based in Karachi. In 2026 I joined Propmotive as a React Native intern and then moved into a full-time software engineering role. I am completing a Bachelor of Science in Software Engineering at Virtual University of Pakistan, and I have been in the Governor Initiative for Artificial Intelligence and Computing since February 2024.
+        </p>
       </div>
     </section>
 
-    <!-- Experience Preview Section -->
-    <section id="experience" class="section" aria-labelledby="experience-heading">
+    <section class="section" id="experience" aria-labelledby="experience-heading">
       <div class="container">
-        <div class="section-heading">
-          <h2 id="experience-heading" class="section-heading__title">Work Experience</h2>
-          <p class="section-heading__subtitle">My professional journey</p>
-        </div>
-
-        <div class="experience-preview">
-          <!-- Experience Preview Item 1 -->
-          <article class="experience-preview-item">
-            <header class="experience-preview-item__header">
-              <h3 class="experience-preview-item__title">Front-End Developer | Self Projects</h3>
-              <p class="experience-preview-item__company">Self Projects</p>
-              <p class="experience-preview-item__date">July 2023 - Present</p>
-            </header>
-            <p class="experience-preview-item__description">
-              Developing and maintaining sites (self projects) using modern technologies.
-            </p>
+        <h2 class="section__label" id="experience-heading">Experience</h2>
+        <div class="timeline">
+          <article class="entry">
+            <p class="entry__when">July 2026 — Present</p>
+            <div>
+              <h3 class="entry__title">Software Engineer</h3>
+              <p class="entry__meta">Propmotive · Full-time</p>
+              <p class="entry__text">Currently employed as a software engineer, after a React Native internship at the same company.</p>
+            </div>
           </article>
-
-          <!-- Experience Preview Item 2 -->
-          <article class="experience-preview-item">
-            <header class="experience-preview-item__header">
-              <h3 class="experience-preview-item__title">Academic Projects (IT Training)</h3>
-              <p class="experience-preview-item__company">IT Training Program</p>
-              <p class="experience-preview-item__date">February 2024 - Present</p>
-            </header>
-            <p class="experience-preview-item__description">
-              Completed multiple hands-on projects as a part of IT training program.
-            </p>
+          <article class="entry">
+            <p class="entry__when">20 Apr 2026 — 20 Jul 2026</p>
+            <div>
+              <h3 class="entry__title">React Native Intern</h3>
+              <p class="entry__meta">Propmotive</p>
+              <p class="entry__text">Gained hands-on experience in React Native development while contributing to mobile application projects.</p>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="entry__when">July 2023 — Present</p>
+            <div>
+              <h3 class="entry__title">Personal Web Development Projects</h3>
+              <p class="entry__meta">Self-directed</p>
+              <p class="entry__text">Built personal websites using HTML, CSS, and JavaScript. Created responsive layouts and deployed projects.</p>
+            </div>
           </article>
         </div>
-
-        <div class="section-actions">
-          <a href="experience.html" class="btn btn--secondary">View Full Experience</a>
-        </div>
       </div>
     </section>
 
-    <!-- Contact Preview Section -->
-    <section id="contact" class="section section--alternate" aria-labelledby="contact-heading">
+    <section class="section" id="education" aria-labelledby="education-heading">
       <div class="container">
-        <div class="section-heading">
-          <h2 id="contact-heading" class="section-heading__title">Get In Touch</h2>
-          <p class="section-heading__subtitle">Let's connect and discuss</p>
-        </div>
-
-        <div class="contact-preview-grid">
-          <a href="mailto:umerfarooq13000@gmail.com" class="contact-preview-link">
-            <span class="contact-preview-link__icon" aria-hidden="true">
-              <svg width="24" height="24"><use href="#icon-email"></use></svg>
-            </span>
-            <span class="contact-preview-link__text">
-              <span class="contact-preview-link__label">Email</span>
-              <span class="contact-preview-link__value">umerfarooq13000@gmail.com</span>
-            </span>
-          </a>
-
-          <a href="https://www.linkedin.com/in/umer-farooq-0a60992b6" class="contact-preview-link" target="_blank" rel="noopener noreferrer">
-            <span class="contact-preview-link__icon" aria-hidden="true">
-              <svg width="24" height="24"><use href="#icon-linkedin"></use></svg>
-            </span>
-            <span class="contact-preview-link__text">
-              <span class="contact-preview-link__label">LinkedIn</span>
-              <span class="contact-preview-link__value">View Profile</span>
-            </span>
-          </a>
-
-          <a href="https://github.com/umer-farooq-2006" class="contact-preview-link" target="_blank" rel="noopener noreferrer">
-            <span class="contact-preview-link__icon" aria-hidden="true">
-              <svg width="24" height="24"><use href="#icon-github"></use></svg>
-            </span>
-            <span class="contact-preview-link__text">
-              <span class="contact-preview-link__label">GitHub</span>
-              <span class="contact-preview-link__value">View Repositories</span>
-            </span>
-          </a>
-        </div>
-
-        <div class="section-actions">
-          <a href="contact.html" class="btn btn--primary">Contact Me</a>
+        <h2 class="section__label" id="education-heading">Education and training</h2>
+        <div class="timeline">
+          <article class="entry">
+            <p class="entry__when">Sep 2025 — Present</p>
+            <div>
+              <h3 class="entry__title">Bachelor of Science in Software Engineering</h3>
+              <p class="entry__meta">Virtual University of Pakistan</p>
+              <p class="entry__text">Currently pursuing an undergraduate degree with a focus on software development and modern technologies.</p>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="entry__when">Feb 2024 — Present</p>
+            <div>
+              <h3 class="entry__title">Artificial Intelligence &amp; Computing Program</h3>
+              <p class="entry__meta">Governor's Initiative for Artificial Intelligence and Computing (GIAIC)</p>
+              <p class="entry__text">Currently enrolled in a structured learning program covering programming, web development, and artificial intelligence.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
-    
-  </main>
-  
-  <!-- Footer -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer__content">
-        <div class="footer__main">
-          <div class="footer__brand">
-            <a href="index.html" class="footer__logo">Umer Farooq</a>
-            <p class="footer__tagline">Software Engineer | Full-Stack Developer | Problem Solver</p>
-          </div>
-          
-          <div class="footer__social">
-            <h3 class="footer__social-heading">Connect With Me</h3>
-            <ul class="footer__social-links">
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/umer-farooq-0a60992b6"
-                  class="footer__social-link"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                >
-                  <svg width="24" height="24" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/umer-farooq-2006"
-                  class="footer__social-link"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
-                >
-                  <svg width="24" height="24" aria-hidden="true"><use href="#icon-github"></use></svg>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="mailto:umerfarooq13000@gmail.com"
-                  class="footer__social-link"
-                  aria-label="Email"
-                >
-                  <svg width="24" height="24" aria-hidden="true"><use href="#icon-email"></use></svg>
-                </a>
-              </li>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 class="section__label" id="skills-heading">Skills</h2>
+        <div class="skill-groups">
+          <article class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li>
             </ul>
-          </div>
-        </div>
-        
-        <div class="footer__bottom">
-          <p class="footer__copyright">&copy; 2026 Umer Farooq's Portfolio. All rights reserved.</p>
-          <ul class="footer__legal">
-            <li><a href="#" class="footer__legal-link">Privacy Policy</a></li>
-            <li><a href="#" class="footer__legal-link">Terms of Service</a></li>
-          </ul>
+          </article>
+          <article class="skill-group">
+            <h3>Web</h3>
+            <ul class="tags">
+              <li class="tag">React</li>
+              <li class="tag">Next.js</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Tailwind CSS</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>Mobile</h3>
+            <ul class="tags">
+              <li class="tag">React Native</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>Data and APIs</h3>
+            <ul class="tags">
+              <li class="tag">Firebase</li>
+              <li class="tag">REST APIs</li>
+              <li class="tag">Database operations</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>Tools</h3>
+            <ul class="tags">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Figma</li>
+              <li class="tag">Cursor</li>
+              <li class="tag">OpenCode</li>
+            </ul>
+          </article>
         </div>
       </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 class="section__label" id="contact-heading">Contact</h2>
+        <p class="section__intro">Open to opportunities and collaboration. Feel free to reach out.</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:umerfarooq13000@gmail.com">
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">umerfarooq13000@gmail.com</span>
+          </a>
+          <a class="contact-card" href="tel:+923351306807">
+            <span class="contact-card__label">Phone</span>
+            <span class="contact-card__value">0335-1306807</span>
+          </a>
+          <a class="contact-card" href="https://maps.google.com/?q=Malir,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__label">Location</span>
+            <span class="contact-card__value">Malir, Karachi, Pakistan</span>
+          </a>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/umer-farooq-0a60992b6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/umer-farooq-2006" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Umer Farooq</p>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
-  
-  <!-- SVG Icon Sprites (Hidden) -->
-  <svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true">
-    <defs>
-      <!-- LinkedIn Icon -->
-      <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-      </symbol>
-      <!-- GitHub Icon -->
-      <symbol id="icon-github" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-      </symbol>
-      <!-- Gmail/Email Icon -->
-      <symbol id="icon-email" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
-      </symbol>
-      <!-- Location/Map Icon -->
-      <symbol id="icon-location" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 0C7.029 0 3 4.029 3 9c0 5.25 7.953 12.785 8.291 13.104a.997.997 0 0 0 1.418 0C13.047 21.785 21 14.25 21 9c0-4.971-4.029-9-9-9zm0 12c-1.654 0-3-1.346-3-3s1.346-3 3-3 3 1.346 3 3-1.346 3-3 3z"/>
-      </symbol>
-      <!-- Menu/Hamburger Icon -->
-      <symbol id="icon-menu" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>
-      </symbol>
-      <!-- Close/X Icon -->
-      <symbol id="icon-close" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
-      </symbol>
-      <!-- Home Icon -->
-      <symbol id="icon-home" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
-      </symbol>
-      <!-- Arrow Right Icon -->
-      <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
-      </symbol>
-      <!-- Check Icon -->
-      <symbol id="icon-check" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-      </symbol>
-    </defs>
-  </svg>
 
-  <!-- JavaScript Files -->
   <script src="js/main.js" defer></script>
 </body>
 </html>
